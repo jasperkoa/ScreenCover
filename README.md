@@ -6,7 +6,7 @@ ScreenCover 是一个 Windows 多显示器屏保工具。手动启动后，所�
 
 ## 快速开始
 
-1. 在本仓库的 **Releases** 页面下载 `ScreenCover-windows.zip`，解压到当前用户可写的文件夹。请将三个 EXE 放在同一目录。
+1. 下载 [ScreenCover-windows.zip](https://github.com/jasperkoa/ScreenCover/releases/latest/download/ScreenCover-windows.zip)，解压到当前用户可写的文件夹。请将三个 EXE 放在同一目录。
 2. 运行 `change.exe` 选择画面，点击「保存」。首次使用直接启动会显示时钟。
 3. 双击 `ScreenCover.exe` 即可覆盖所有显示器。退出时先按住 **Ctrl + Alt + Shift**，再按 **F11**，最后松开整组按键。
 
