@@ -1,0 +1,6 @@
+/dist/
+/artifacts/
+/screen.json
+/.vs/
+*.user
+*.suo
